@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Monsoon Grand Prix — rain-soaked street racing in Dhaka</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a12;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #game {
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    display: block;
+    background: #0b1020;
+    box-shadow: 0 0 60px rgba(20, 40, 90, 0.55);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module">
+  import { bootGame } from './src/main.js';
+  const canvas = document.getElementById('game');
+  bootGame(canvas);
+</script>
+</body>
+</html>
